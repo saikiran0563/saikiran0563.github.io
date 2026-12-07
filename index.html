@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sai Kiran Buska | Full Stack Developer</title>
+<meta name="description" content="Portfolio of Sai Kiran Buska, a full stack developer (React.js, Flask, MySQL) building toward AI and machine learning roles.">
+<style>
+:root{
+  --bg:#f7f9fc;--surface:#ffffff;--text:#1b2430;--muted:#5a6676;--navy:#12306b;--accent:#2563eb;--border:#dde3ec;--chip:#e8eefb;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0d1420;--surface:#151e2e;--text:#e6ebf3;--muted:#9aa7ba;--navy:#8fb1ff;--accent:#6b9bff;--border:#26334a;--chip:#1e2b45;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0d1420;--surface:#151e2e;--text:#e6ebf3;--muted:#9aa7ba;--navy:#8fb1ff;--accent:#6b9bff;--border:#26334a;--chip:#1e2b45;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--surface);border-bottom:1px solid var(--border);z-index:20}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.brand{font-weight:700;color:var(--navy)}
+.nav nav{display:flex;gap:16px;overflow-x:auto;font-size:14px}
+.nav nav a{color:var(--muted);white-space:nowrap}
+.hero{padding:72px 0 56px}
+.hero small{color:var(--accent);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:10px 0;color:var(--navy)}
+.hero p{max-width:620px;color:var(--muted);font-size:1.05rem}
+.hero-row{display:flex;align-items:center;gap:32px;flex-wrap:wrap-reverse;justify-content:space-between}
+.hero-text{flex:1 1 380px}
+.avatar{width:200px;height:200px;border-radius:50%;border:4px solid var(--chip);background:var(--navy);color:var(--surface);display:flex;align-items:center;justify-content:center;font-size:3rem;font-weight:700;overflow:hidden;flex:0 0 auto}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;font-weight:600;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{text-decoration:none;opacity:.92}
+section{padding:48px 0;border-top:1px solid var(--border)}
+h2{color:var(--navy);margin:0 0 20px;font-size:1.5rem}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:6px 0;color:var(--muted);font-size:.96rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--chip);color:var(--navy);padding:4px 10px;border-radius:999px;font-size:.82rem;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:.92rem;font-weight:600}
+ul.plain{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+.meta{font-size:.85rem;color:var(--muted)}
+.skills h3{font-size:.95rem;margin:0 0 8px;color:var(--text)}
+footer{padding:28px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <span class="brand">Sai Kiran Buska</span>
+    <nav>
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="hero">
+   <div class="hero-row">
+    <div class="hero-text">
+    <small>Full Stack Developer · Hyderabad, India</small>
+    <h1>Hi, I’m Sai Kiran Buska.</h1>
+    <p>I build full stack web applications with React.js, Flask and MySQL, and I am now growing into AI and machine learning engineering. I am open to entry-level roles.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">View my projects</a>
+      <a class="btn" href="https://github.com/saikiran0563" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/sai-kiran-buska-127866403" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+    </div>
+    <div class="avatar" id="photo"><img src="images/photo.jpg" alt="Sai Kiran Buska" width="200" height="200"></div>
+   </div>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a Computer Science graduate (B.Tech, 2021–2025) trained in Python full stack development. I like turning ideas into working, deployed applications: REST APIs, authentication, databases and clean, responsive interfaces.</p>
+    <p>My current focus is building a strong foundation in Python, SQL, data analysis and machine learning, with the goal of working as an AI Engineer or in a Data/AI role. I am also open to Python, backend and full stack development roles.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Java (basic)</span><span class="chip">C++ (basics)</span></div></div>
+      <div class="card"><h3>Frontend &amp; Backend</h3><div class="chips"><span class="chip">React.js</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">SQLAlchemy</span><span class="chip">JWT Authentication</span><span class="chip">Vite</span><span class="chip">Bootstrap</span><span class="chip">Axios</span></div></div>
+      <div class="card"><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">MongoDB</span></div></div>
+      <div class="card"><h3>Data &amp; Tools</h3><div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span><span class="chip">scikit-learn (learning)</span><span class="chip">Jupyter</span><span class="chip">Git &amp; GitHub</span><span class="chip">Render (deployment)</span></div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Job Application Tracker &amp; Analytics</h3>
+        <p>A full stack application for managing job applications: search and filter opportunities, and see application progress on a dashboard with analytics charts. Deployed on Render.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">JWT</span><span class="chip">Recharts</span></div>
+        <div class="links">
+          <a href="https://job-application-tracker-u4ga.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+          <a href="https://github.com/saikiran0563/Job-Application-Tracker" target="_blank" rel="noopener">Source code ↗</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Task Manager</h3>
+        <p>A full stack task manager with user registration and login, protected task APIs and full CRUD operations. Each user sees only their own tasks. Deployed on Render.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">SQLAlchemy</span><span class="chip">JWT</span></div>
+        <div class="links">
+          <a href="https://task-manager-frontend-s5cz.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+          <a href="https://github.com/saikiran0563/Task-Manager" target="_blank" rel="noopener">Source code ↗</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>StockFlow: Inventory &amp; Order Management</h3>
+        <p>A B2B distribution operations app that tracks physical and reserved inventory, handles orders, enforces role-based permissions and keeps a ledger of every stock movement. Built as a portfolio project with fictional demo data; runs locally.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">pytest</span></div>
+        <div class="links"><a href="https://github.com/saikiran0563/StockFlow" target="_blank" rel="noopener">Source code ↗</a></div>
+      </div>
+      <div class="card">
+        <h3>Python Daily</h3>
+        <p>A week-by-week learning repository covering Python, REST API consumption, file I/O, logging, testing and SQL practice, with automated checks through GitHub Actions.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">REST APIs</span><span class="chip">pytest</span><span class="chip">SQL</span></div>
+        <div class="links"><a href="https://github.com/saikiran0563/python-daily" target="_blank" rel="noopener">Source code ↗</a></div>
+      </div>
+      <div class="card">
+        <h3>Python Course Work</h3>
+        <p>My Python learning journal: class examples, assignments, weekly tests and practice problems, from fundamentals and OOP to NumPy and pandas.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">OOP</span><span class="chip">NumPy</span><span class="chip">pandas</span></div>
+        <div class="links"><a href="https://github.com/saikiran0563/Python-Course-Work" target="_blank" rel="noopener">Source code ↗</a></div>
+      </div>
+      <div class="card">
+        <h3>HTML &amp; CSS Practice</h3>
+        <p>Responsive frontend exercises and page recreations using HTML, CSS and Bootstrap.</p>
+        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span></div>
+        <div class="links"><a href="https://github.com/saikiran0563/HTML" target="_blank" rel="noopener">Source code ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education &amp; Training</h2>
+    <div class="grid">
+      <div class="card"><h3>B.Tech, Computer Science Engineering</h3><p>Sai Spurthi Institute of Technology (JNTUH)</p><p class="meta">2021 – 2025</p></div>
+      <div class="card"><h3>Python Full Stack Development</h3><p>Codegnan IT Solutions, including Frontend Development certification</p><p class="meta">Sep 2025 – Apr 2026</p></div>
+      <div class="card"><h3>Intermediate (M.P.C.)</h3><p>Telangana State Residential School and Junior College (Boys), Enkoor</p><p class="meta">2019 – 2021</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I am looking for entry-level AI Engineer, Machine Learning, Data/AI and full stack developer roles. Feel free to reach out.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:saikirn049@gmail.com">saikirn049@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/sai-kiran-buska-127866403" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/saikiran0563" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>© 2026 Sai Kiran Buska · Hyderabad, Telangana</footer>
+</body>
+</html>
