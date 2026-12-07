@@ -21,4 +21,9 @@ From this directory, run `python -m http.server 8000` and open http://localhost:
 GitHub Pages, main branch, root directory. Changes are published through the existing Pages configuration.
 
 ## Notes
-No third-party JavaScript, analytics, login forms or tracking. The two project demo links are external Render deployments; StockFlow is marked in development. Screenshots are from repository documentation. This portfolio does not claim professional experience. Site security classification is handled separately in Google Search Console.
+No third-party JavaScript, analytics, login forms or tracking. Direct Render demo links have been temporarily removed from the portfolio while their security status is reviewed; source repositories remain linked. StockFlow is marked in development. Screenshots are from repository documentation. This portfolio does not claim professional experience. Site security classification is handled separately in Google Search Console.
+
+## Security maintenance
+- The HTML declares a restrictive Content Security Policy: local styles and images only, no scripts, frames, objects, network requests or form submissions.
+- External profile and repository links use explicit HTTPS destinations and safe relationship attributes. The public résumé opens as a clearly labeled PDF rather than triggering a download.
+- The Google Search Console verification file must remain unchanged. Enforce HTTPS in Pages settings, inspect Security Issues and request review only after investigating all affected pages. A CSP does not remove Safe Browsing classifications.
