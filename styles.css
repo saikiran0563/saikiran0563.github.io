@@ -110,3 +110,16 @@
   .hero h1 {font-size:2rem}
   .feature-body,.feature-visual,.project-card,.skill-card,.practice {padding:15px}
 }
+
+/* Featured StockFlow project — local, script-free evidence panel. */
+.feature + .feature {margin-top:18px}
+.project-grid.single-project {grid-template-columns:minmax(0,1fr)}
+.stockflow-visual {gap:12px}
+.stockflow-visual .diagram {margin:10px 0 0;min-height:72px}
+.stockflow-evidence {min-width:0;padding:16px;border:1px solid var(--line);background:var(--surface);border-radius:12px}
+.stockflow-evidence h4 {margin:6px 0;font-size:1.05rem;color:var(--text)}
+.stockflow-evidence p:not(.mini-label) {font-size:.87rem}
+.stockflow-evidence .stockflow-flow {font-weight:750;color:var(--text);margin-top:6px}
+.stockflow-evidence a {display:block;font-size:.86rem;margin-top:9px;overflow-wrap:anywhere}
+@media screen and (max-width:900px) {.stockflow-visual {grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:640px) {.feature + .feature {margin-top:12px}}
