@@ -1,6 +1,6 @@
 # Sai Kiran Buska — Developer Portfolio
 
-Static personal portfolio showcasing StockFlow (FastAPI, PostgreSQL, React/TypeScript), Task Manager, Job Application Tracker, technical skills, education and training.
+Static personal portfolio showcasing CivicResolve (Python/FastAPI, Express, MongoDB, React, Angular and Ionic), StockFlow (FastAPI, PostgreSQL, React/TypeScript), Task Manager, Job Application Tracker, technical skills, education and training.
 
 ## Website
 https://saikiran0563.github.io/
@@ -21,7 +21,7 @@ From this directory, run `python -m http.server 8000` and open http://localhost:
 GitHub Pages, main branch, root directory. Changes are published through the existing Pages configuration.
 
 ## Notes
-No third-party JavaScript, analytics, login forms or tracking. Direct Render demo links have been temporarily removed from the portfolio while their security status is reviewed; source repositories remain linked. StockFlow v1.1 is the featured local portfolio project, with a linked screenshot gallery, architecture, API documentation and successful CI evidence. Cloud deployment is not configured. Screenshots are from repository documentation. This portfolio does not claim professional experience. Site security classification is handled separately in Google Search Console.
+No third-party JavaScript, analytics, login forms or tracking. Direct Render demo links have been temporarily removed from the portfolio while their security status is reviewed; source repositories remain linked. CivicResolve v1.0 is the first featured local portfolio project, with verified local automated tests and links to architecture, API and model documentation. AWS deployment and Android APK release are deferred. StockFlow v1.1 remains a featured local portfolio project, with a linked screenshot gallery, architecture, API documentation and successful CI evidence. Cloud deployment is not configured. Screenshots are from repository documentation. This portfolio does not claim professional experience. Site security classification is handled separately in Google Search Console.
 
 ## Security maintenance
 - The HTML declares a restrictive Content Security Policy: local styles and images only, no scripts, frames, objects, network requests or form submissions.
